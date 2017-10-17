@@ -19,7 +19,7 @@ Tato licence je volným překladem [WTFPL](http://www.wtfpl.net).
 
 Já jsem z Ostravy!!!, tak slovo pyča pišu s kratkym tvrdym.
 
-LICENCE DĚLEJ SI CO KURVA CHCEŠ, PYČO!!!
+LICENCE DĚLEJ SI CO KURVA CHCEŠ, PYČO!!!<br />
 PODMÍNKY PRO KOPÍROVÁNÍ, ŠÍŘENÍ A ÚPRAVY:
 
   1. Prostě si kurva DĚLÁŠ CO CHCEŠ, PYČO!!!
