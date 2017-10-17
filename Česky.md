@@ -17,7 +17,7 @@ Program lze volně využívat a distribuovat při splnění podmínek následuj�
 ## LICENCE DĚLEJ SI CO KURVA CHCEŠ, PYČO!!!
 Tato licence je volným překladem [WTFPL](http://www.wtfpl.net).
 
-Já jsem z Ostravy!!!, tak slovo pyča pišu s krátkym tvrdym.
+Já jsem z Ostravy!!!, tak slovo pyča pišu s kratkym tvrdym.
 
 LICENCE DĚLEJ SI CO KURVA CHCEŠ, PYČO!!!
 PODMÍNKY PRO KOPÍROVÁNÍ, ŠÍŘENÍ A ÚPRAVY:
