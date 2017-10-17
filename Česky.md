@@ -1,8 +1,8 @@
 # DavkoveMazaniSouboru - Česky
 
-Toto je jednoduchá utilita pro hromadné mazání souborů z jednoho adresáře.
+DavkoveMazaniSouboru je jednoduchá utilitka pro hromadné mazání souborů ze složky.
 
-Vydání pro Windows jsou dostupné v češtině a angličtině. V repozitáři se nachází projektový soubor pro Code::Blocks pro případ, že byste si chtěli program zkompilovat. Zdrojový kód neobsahuje kód závislý na platformě, je možno program využít i na jiných operačních systémech.
+Vydání pro Windows jsou dostupná v češtině a angličtině. Zdrojový kód není závislý na platformě, program je po zkompilování možno využít i na jiných operačních systémech. V repozitáři se nachází projektový soubor [Code::Blocks](http://www.codeblocks.org/) pro případ, že byste si chtěli program zkompilovat. 
 
 # Kompilace
 
@@ -20,6 +20,6 @@ Tato licence je volným překladem [WTFPL](http://www.wtfpl.net).
 Já jsem z Ostravy!!!, tak slovo pyča pišu s kratkym tvrdym.
 
 LICENCE DĚLEJ SI CO KURVA CHCEŠ, PYČO!!!<br />
-PODMÍNKY PRO KOPÍROVÁNÍ, ŠÍŘENÍ A ÚPRAVY:
+PODMÍNKY PRO POUŽÍVÁNÍ, KOPÍROVÁNÍ, ŠÍŘENÍ A ÚPRAVY:
 
   1. Prostě si kurva DĚLÁŠ CO CHCEŠ, PYČO!!!
