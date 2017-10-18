@@ -1,6 +1,6 @@
 # BatchFileDelete - English
 
-This is a very basic utility for deleting a batch of files from a single directory.
+This is a very basic GUI utility for deleting a batch of files from a single directory.
 
 Windows releases in English and Czech are provided. For other platforms, you can use the Code::Blocks project file to compile it by yourself. There is no platform specific code.
 
